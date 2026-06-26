@@ -1,0 +1,21 @@
+{
+  "name": "CodeArena",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --parallel -r dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+  "packages/api/src/**/*.{ts,js}": "prettier --write",
+  "packages/ui/src/**/*.{ts,tsx,css}": "prettier --write"
+  },
+  "devDependencies": {
+    "husky": "^9.1.7",
+    "lint-staged": "^17.0.8",
+    "prettier": "^3.8.4",
+    "typescript": "^6.0.3"
+  }
+}
